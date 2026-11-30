@@ -1,5 +1,9 @@
-.venv/
-.idea/
-__pycache__/
-za_traffic_2020/
 dataset_processed/
+za_traffic_2020/
+runs/
+weights/
+*.pt
+*.pth
+*.zip
+__pycache__/
+.venv/
